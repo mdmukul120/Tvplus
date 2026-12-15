@@ -1,0 +1,24 @@
+name: Probe APKPure HTML (temporary)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch sample pages
+        run: |
+          mkdir -p probe
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+          curl -sSL -A "$UA" --compressed "https://apkpure.com/app" -o probe/app.html
+          curl -sSL -A "$UA" --compressed "https://apkpure.com/game" -o probe/game.html
+          curl -sSL -A "$UA" --compressed "https://apkpure.com/communication?page=2" -o probe/category.html
+          curl -sSL -A "$UA" --compressed "https://apkpure.com/whatsapp-android/com.whatsapp" -o probe/detail.html
+          curl -sSL -A "$UA" --compressed "https://m.apkpure.com/whatsapp-android/com.whatsapp/download" -o probe/download.html
+          wc -c probe/*.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apkpure-html
+          path: probe/
