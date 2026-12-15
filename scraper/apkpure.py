@@ -138,9 +138,11 @@ class Fetcher:
             "Accept-Language": "en-US,en;q=0.9",
         })
         self.stats = {"ok": 0, "blocked": 0, "errors": 0}
-        # Cloudflare challenges are IP-wide, not URL-specific: once a transport
-        # has been challenged, retrying it for hundreds of URLs wastes time.
+        # Cloudflare challenges (and repeated timeouts) are IP-wide, not
+        # URL-specific: retrying a dead transport for hundreds of URLs is a
+        # waste of a whole cron budget.
         self.blocked_transports = set()
+        self._consecutive_errors = {}
 
     def _cache_path(self, url):
         if not self.cache_dir:
@@ -162,7 +164,7 @@ class Fetcher:
         response = self.session.get(
             reader,
             timeout=self.timeout,
-            headers={"x-engine": "browser", "x-timeout": "25", "accept": "text/plain"},
+            headers={"x-engine": "browser", "x-timeout": "10", "accept": "text/plain"},
         )
         return getattr(response, "status_code", 200), getattr(response, "text", "")
 
@@ -205,9 +207,15 @@ class Fetcher:
                         self.blocked_transports.add(transport)
                         raise RuntimeError(f"Cloudflare challenge via {transport}")
                     self.stats["ok"] += 1
+                    self._consecutive_errors[transport] = 0
                     return body
                 except Exception as exc:  # noqa: BLE001 - try the next transport
                     last_error = exc
+                    self._consecutive_errors[transport] = self._consecutive_errors.get(transport, 0) + 1
+                    if self._consecutive_errors[transport] >= 2:
+                        # Timeouts / connection errors from a datacenter IP
+                        # will not get better on the next URL either.
+                        self.blocked_transports.add(transport)
                     if transport in self.blocked_transports:
                         break  # no point retrying an IP-wide block
                     if attempt < self.retries:
