@@ -1,6 +1,9 @@
 name: Probe APKPure HTML (temporary)
 
 on:
+  push:
+    branches:
+      - arena/4411593f-tvplus
   workflow_dispatch:
 
 jobs:
