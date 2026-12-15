@@ -6,8 +6,12 @@ on:
       - arena/4411593f-tvplus
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   probe:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[probe]')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -21,7 +25,10 @@ jobs:
           curl -sSL -A "$UA" --compressed "https://apkpure.com/whatsapp-android/com.whatsapp" -o probe/detail.html
           curl -sSL -A "$UA" --compressed "https://m.apkpure.com/whatsapp-android/com.whatsapp/download" -o probe/download.html
           wc -c probe/*.html
-      - uses: actions/upload-artifact@v4
-        with:
-          name: apkpure-html
-          path: probe/
+      - name: Save probe HTML to branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add probe/*.html
+          git commit -m "chore: save probe html" || exit 0
+          git push
