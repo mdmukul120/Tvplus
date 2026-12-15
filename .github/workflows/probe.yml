@@ -15,20 +15,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch sample pages
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
         run: |
-          mkdir -p probe
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-          curl -sSL -A "$UA" --compressed "https://apkpure.com/app" -o probe/app.html
-          curl -sSL -A "$UA" --compressed "https://apkpure.com/game" -o probe/game.html
-          curl -sSL -A "$UA" --compressed "https://apkpure.com/communication?page=2" -o probe/category.html
-          curl -sSL -A "$UA" --compressed "https://apkpure.com/whatsapp-android/com.whatsapp" -o probe/detail.html
-          curl -sSL -A "$UA" --compressed "https://m.apkpure.com/whatsapp-android/com.whatsapp/download" -o probe/download.html
-          wc -c probe/*.html
-      - name: Save probe HTML to branch
+          pip install playwright curl_cffi beautifulsoup4 requests
+          playwright install chromium --with-deps
+      - name: Probe with different clients
+        run: python scripts/probe_client.py
+      - name: Save probe results to branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add probe/*.html
-          git commit -m "chore: save probe html" || exit 0
+          git add probe/
+          git commit -m "chore: save probe results" || exit 0
           git push
