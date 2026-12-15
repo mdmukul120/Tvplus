@@ -138,6 +138,9 @@ class Fetcher:
             "Accept-Language": "en-US,en;q=0.9",
         })
         self.stats = {"ok": 0, "blocked": 0, "errors": 0}
+        # Cloudflare challenges are IP-wide, not URL-specific: once a transport
+        # has been challenged, retrying it for hundreds of URLs wastes time.
+        self.blocked_transports = set()
 
     def _cache_path(self, url):
         if not self.cache_dir:
@@ -176,10 +179,12 @@ class Fetcher:
             raise FileNotFoundError(f"no cached HTML for {url}")
         return 200, path.read_text(encoding="utf-8", errors="replace")
 
-    def get(self, url, allow_markdown=False):
+    def get(self, url):
         """Return page text, or None when every transport is blocked/failing."""
         last_error = None
         for transport in self.transports:
+            if transport in self.blocked_transports:
+                continue
             for attempt in range(self.retries + 1):
                 try:
                     time.sleep(self.delay + random.uniform(0, self.delay * 0.35))
@@ -197,19 +202,23 @@ class Fetcher:
                         raise RuntimeError(f"HTTP {status} from {transport}")
                     if is_challenge(body):
                         self.stats["blocked"] += 1
+                        self.blocked_transports.add(transport)
                         raise RuntimeError(f"Cloudflare challenge via {transport}")
-                    if transport == "jina" and not allow_markdown:
-                        # Markdown reader: usable only for discovery/metadata.
-                        pass
                     self.stats["ok"] += 1
                     return body
                 except Exception as exc:  # noqa: BLE001 - try the next transport
                     last_error = exc
+                    if transport in self.blocked_transports:
+                        break  # no point retrying an IP-wide block
                     if attempt < self.retries:
                         time.sleep(1.5 * (attempt + 1))
         self.stats["errors"] += 1
         print(f"  ! fetch failed ({url}): {last_error}", file=sys.stderr)
         return None
+
+    @property
+    def all_blocked(self):
+        return bool(self.transports) and all(t in self.blocked_transports for t in self.transports)
 
     def soup(self, url):
         body = self.get(url)
@@ -651,9 +660,16 @@ def run(args):
     category_map = {c["slug"]: c["name"] for c in categories}
     print(f"      {len(categories)} categories")
 
+    if fetcher.all_blocked:
+        print("All fetch transports are blocked by Cloudflare. Keeping the previous snapshot.", file=sys.stderr)
+        return 2
+
     print("[2/5] crawling listing pages")
     discovered = {}
     for index, category in enumerate(categories, 1):
+        if fetcher.all_blocked:
+            print("  ! all transports blocked during listing crawl; stopping early", file=sys.stderr)
+            break
         for page_number in range(1, args.pages_per_category + 1):
             url = f"{category['url']}?page={page_number}" if page_number > 1 else category["url"]
             soup = fetcher.soup(url)
@@ -687,6 +703,9 @@ def run(args):
     apps = []
     new_updates = []
     for index, item in enumerate(list(discovered.values())[: args.max_apps], 1):
+        if fetcher.all_blocked:
+            print("  ! all transports blocked during detail crawl; stopping early", file=sys.stderr)
+            break
         soup = fetcher.soup(item["detail_url"])
         if not soup:
             continue

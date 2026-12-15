@@ -123,7 +123,7 @@ python3 -m scraper.apkpure --transport direct,jina,proxy \
   --proxy-url 'https://your-proxy.example/?url={url}'
 ```
 
-সব transport ব্লক হলে ক্রলার **exit 2** দেয়, workflow আগের ভালো স্ন্যাপশট অক্ষত রেখে শুধু warning লেখে — API কখনোই খালি হয়ে যায় না। GitHub Actions-এ `APKPURE_PROXY_URL` সিক্রেট সেট করলে cron নিজে থেকেই আপডেট চালিয়ে যেতে পারবে।
+সব transport ব্লক হলে ক্রলার প্রিফ্লাইটেই থেমে যায় (**exit 2**); workflow আগের ভালো স্ন্যাপশট অক্ষত রেখে শুধু warning লেখে — API কখনোই খালি হয়ে যায় না এবং অপ্রয়োজনীয়ভাবে শত শত পেইজে retry করে না। GitHub Actions-এ `APKPURE_PROXY_URL` সিক্রেট সেট করলে cron নিজে থেকেই আপডেট চালিয়ে যেতে পারবে।
 
 ---
 
@@ -167,4 +167,4 @@ Project `apkpure-catalog` ইতিমধ্যে তৈরি ও production-�
 - Repository-টি Vercel-এর সাথে Git-connect করলে প্রতিটি push-এ স্বয়ংক্রিয়ভাবে deploy হবে, অথবা
 - Deploy Hook তৈরি করে GitHub secret `VERCEL_DEPLOY_HOOK_URL`-এ বসালে প্রতি সফল ক্রলের পর নিজে থেকে ডিপ্লয় হবে।
 
-Project settings: framework `vite` (custom build/install = `echo no-build`), output directory `.` — শুধু `api/` serverless functions ও `public/` স্ট্যাটিক ফাইল ব্যবহার করা হয়, কোনো build step নেই।
+Project settings: framework `vite` (custom build/install = `echo no-build`), **output directory `public`** — শুধু `api/` serverless functions ও `public/` স্ট্যাটিক ফাইল ব্যবহার করা হয়, কোনো build step নেই। output directory `public` না হলে স্ট্যাটিক ফাইল `/public/...` পাথে সার্ভ হয়।
