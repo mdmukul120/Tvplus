@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/food_and_drink",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Food & Drink",
+    "slug": "food_and_drink",
+    "url": "https://apkpure.com/food_and_drink"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

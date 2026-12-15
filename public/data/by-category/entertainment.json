@@ -1,0 +1,165 @@
+{
+  "category": {
+    "api_url": "/api/categories/entertainment",
+    "app_count": 4,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLnNoYXJwZXJzdHVkaW8uZ3lyb3BhZF9pY29uXzE3OTE2MDMyOTJfMDMy/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Entertainment",
+    "slug": "entertainment",
+    "url": "https://apkpure.com/entertainment"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "entertainment"
+      ],
+      "category": {
+        "name": "Entertainment",
+        "slug": "entertainment"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/gyropad/com.sharperstudio.gyropad",
+      "developer": "",
+      "download": "https://apkpure.com/gyropad/com.sharperstudio.gyropad/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/gyropad/com.sharperstudio.gyropad/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLnNoYXJwZXJzdHVkaW8uZ3lyb3BhZF9pY29uXzE3OTE2MDMyOTJfMDMy/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Gyropad",
+      "package": "com.sharperstudio.gyropad",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "gyropad",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-11-21",
+      "version": "3.0.1",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "entertainment"
+      ],
+      "category": {
+        "name": "Entertainment",
+        "slug": "entertainment"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/iq-tv/com.iqquality.tv",
+      "developer": "",
+      "download": "https://apkpure.com/iq-tv/com.iqquality.tv/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/iq-tv/com.iqquality.tv/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "1K+",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "IQ TV",
+      "package": "com.iqquality.tv",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "iq-tv",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "entertainment"
+      ],
+      "category": {
+        "name": "Entertainment",
+        "slug": "entertainment"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/moviebox-movies-tv-series/com.reelscoutmovie.discovery",
+      "developer": "",
+      "download": "https://apkpure.com/moviebox-movies-tv-series/com.reelscoutmovie.discovery/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/moviebox-movies-tv-series/com.reelscoutmovie.discovery/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLnJlZWxzY291dG1vdmllLmRpc2NvdmVyeV9pY29uXzE3OTU5MjA0NzJfMDQ4/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "MovieBox - Movies & Tv Series",
+      "package": "com.reelscoutmovie.discovery",
+      "rating": 0.0,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "moviebox-movies-tv-series",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "entertainment"
+      ],
+      "category": {
+        "name": "Entertainment",
+        "slug": "entertainment"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/reality-become-an-anime-avatar-app/net.wrightflyer.le.reality",
+      "developer": "",
+      "download": "https://apkpure.com/reality-become-an-anime-avatar-app/net.wrightflyer.le.reality/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/reality-become-an-anime-avatar-app/net.wrightflyer.le.reality/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "https://image.winudf.com/v2/image1/bmV0LndyaWdodGZseWVyLmxlLnJlYWxpdHlfaWNvbl8xNzgwOTA5MDk4XzA0MQ/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "REALITY-Become an Anime Avatar",
+      "package": "net.wrightflyer.le.reality",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "reality-become-an-anime-avatar-app",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-12-14",
+      "version": "26.50.0",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 4
+  }
+}

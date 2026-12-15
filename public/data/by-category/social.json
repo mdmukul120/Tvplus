@@ -1,0 +1,165 @@
+{
+  "category": {
+    "api_url": "/api/categories/social",
+    "app_count": 4,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmZhY2Vib29rLmthdGFuYV9pY29uXzE3ODA5NDQ4MzBfMDAy/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Social",
+    "slug": "social",
+    "url": "https://apkpure.com/social"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "social"
+      ],
+      "category": {
+        "name": "Social",
+        "slug": "social"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/facebook-app/com.facebook.katana",
+      "developer": "Meta Platforms, Inc.",
+      "download": "https://apkpure.com/facebook-app/com.facebook.katana/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/facebook-app/com.facebook.katana/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmZhY2Vib29rLmthdGFuYV9pY29uXzE3ODA5NDQ4MzBfMDAy/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Facebook",
+      "package": "com.facebook.katana",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "facebook-app",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "social"
+      ],
+      "category": {
+        "name": "Social",
+        "slug": "social"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/facebook-lite-app/com.facebook.lite",
+      "developer": "Meta Platforms, Inc.",
+      "download": "https://apkpure.com/facebook-lite-app/com.facebook.lite/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/facebook-lite-app/com.facebook.lite/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmZhY2Vib29rLmxpdGVfaWNvbl9pZF8xNzgxNTYwMjg0XzAxMg/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Facebook Lite",
+      "package": "com.facebook.lite",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "facebook-lite-app",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "social"
+      ],
+      "category": {
+        "name": "Social",
+        "slug": "social"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/muse-from-meta/com.facebook.aura",
+      "developer": "Meta Platforms, Inc.",
+      "download": "https://apkpure.com/muse-from-meta/com.facebook.aura/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/muse-from-meta/com.facebook.aura/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmZhY2Vib29rLmF1cmFfaWNvbl8xNzg5OTUzNDA4XzA1Ng/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Muse from Meta",
+      "package": "com.facebook.aura",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "muse-from-meta",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "social"
+      ],
+      "category": {
+        "name": "Social",
+        "slug": "social"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/tiktok-app/com.zhiliaoapp.musically",
+      "developer": "TikTok Pte. Ltd.",
+      "download": "https://apkpure.com/tiktok-app/com.zhiliaoapp.musically/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/tiktok-app/com.zhiliaoapp.musically/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "70M+",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLnpoaWxpYW9hcHAubXVzaWNhbGx5X2ljb25fMTc4MDkyNDkzOF8wNjI/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "TikTok",
+      "package": "com.zhiliaoapp.musically",
+      "rating": 8.2,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "tiktok-app",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 4
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/travel_and_local",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Travel & Local",
+    "slug": "travel_and_local",
+    "url": "https://apkpure.com/travel_and_local"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

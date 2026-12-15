@@ -1,0 +1,165 @@
+{
+  "category": {
+    "api_url": "/api/categories/game_puzzle",
+    "app_count": 4,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmdyYW5kZ2FtZXMuY2F0YmxvY2tqYW1faWNvbl8xNzg4ODY0MzkwXzA4Nw/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Puzzle",
+    "slug": "game_puzzle",
+    "url": "https://apkpure.com/game_puzzle"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "game_puzzle"
+      ],
+      "category": {
+        "name": "Puzzle",
+        "slug": "game_puzzle"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/block-out-color-sort-puzzle/com.grandgames.catblockjam",
+      "developer": "",
+      "download": "https://apkpure.com/block-out-color-sort-puzzle/com.grandgames.catblockjam/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/block-out-color-sort-puzzle/com.grandgames.catblockjam/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmdyYW5kZ2FtZXMuY2F0YmxvY2tqYW1faWNvbl8xNzg4ODY0MzkwXzA4Nw/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Block Out! - Color Sort Puzzle",
+      "package": "com.grandgames.catblockjam",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "block-out-color-sort-puzzle",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-12-11",
+      "version": "1533",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_puzzle"
+      ],
+      "category": {
+        "name": "Puzzle",
+        "slug": "game_puzzle"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/cube-land-puzzle-game/com.rotatelab.cubeblast",
+      "developer": "",
+      "download": "https://apkpure.com/cube-land-puzzle-game/com.rotatelab.cubeblast/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/cube-land-puzzle-game/com.rotatelab.cubeblast/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLnJvdGF0ZWxhYi5jdWJlYmxhc3RfaWNvbl8xNzc5NDg1NzY0XzA3NQ/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Cube Land Puzzle Game",
+      "package": "com.rotatelab.cubeblast",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "cube-land-puzzle-game",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-12-14",
+      "version": "0.6.8",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_puzzle"
+      ],
+      "category": {
+        "name": "Puzzle",
+        "slug": "game_puzzle"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/fish-sort-puzzle-match-game/triple.sorting.bubble.fish.match",
+      "developer": "",
+      "download": "https://apkpure.com/fish-sort-puzzle-match-game/triple.sorting.bubble.fish.match/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/fish-sort-puzzle-match-game/triple.sorting.bubble.fish.match/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/dHJpcGxlLnNvcnRpbmcuYnViYmxlLmZpc2gubWF0Y2hfaWNvbl8xNzk1MTc2ODQwXzA0NQ/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Fish Sort Puzzle",
+      "package": "triple.sorting.bubble.fish.match",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "fish-sort-puzzle-match-game",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-12-12",
+      "version": "2.3111",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_puzzle"
+      ],
+      "category": {
+        "name": "Puzzle",
+        "slug": "game_puzzle"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/pixel-flow/com.loomgames.pixelflow",
+      "developer": "",
+      "download": "https://apkpure.com/pixel-flow/com.loomgames.pixelflow/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/pixel-flow/com.loomgames.pixelflow/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmxvb21nYW1lcy5waXhlbGZsb3dfaWNvbl8xNzYwNDEyOTE0XzA4OA/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Pixel Flow!",
+      "package": "com.loomgames.pixelflow",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "pixel-flow",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-12-14",
+      "version": "0.40.3",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 4
+  }
+}

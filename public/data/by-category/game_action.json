@@ -1,0 +1,202 @@
+{
+  "category": {
+    "api_url": "/api/categories/game_action",
+    "app_count": 5,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmR0cy5mcmVlZmlyZW1heF9pY29uXzE3OTU2ODk5MTBfMDQz/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Action",
+    "slug": "game_action",
+    "url": "https://apkpure.com/game_action"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "game_action"
+      ],
+      "category": {
+        "name": "Action",
+        "slug": "game_action"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/free-fire-max-game/com.dts.freefiremax",
+      "developer": "GARENA INTERNATIONAL I",
+      "download": "https://apkpure.com/free-fire-max-game/com.dts.freefiremax/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/free-fire-max-game/com.dts.freefiremax/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "30M+",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmR0cy5mcmVlZmlyZW1heF9pY29uXzE3OTU2ODk5MTBfMDQz/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Free Fire MAX: Storm Arena",
+      "package": "com.dts.freefiremax",
+      "rating": 8.7,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "free-fire-max-game",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_action"
+      ],
+      "category": {
+        "name": "Action",
+        "slug": "game_action"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/free-fire-app/com.dts.freefireth",
+      "developer": "GARENA INTERNATIONAL I",
+      "download": "https://apkpure.com/free-fire-app/com.dts.freefireth/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/free-fire-app/com.dts.freefireth/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmR0cy5mcmVlZmlyZXRoX2ljb25fMTc5NjE5MjgzMV8wMDk/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Free Fire: Storm Arena",
+      "package": "com.dts.freefireth",
+      "rating": 8.6,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "free-fire-app",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_action"
+      ],
+      "category": {
+        "name": "Action",
+        "slug": "game_action"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/hyfun-cloud-gaming/com.hyfun.cloudgame.platform",
+      "developer": "",
+      "download": "https://apkpure.com/hyfun-cloud-gaming/com.hyfun.cloudgame.platform/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/hyfun-cloud-gaming/com.hyfun.cloudgame.platform/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmh5ZnVuLmNsb3VkZ2FtZS5wbGF0Zm9ybV9pY29uXzE3OTM2NDI0ODJfMDI4/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "HyFun: Cloud Gaming",
+      "package": "com.hyfun.cloudgame.platform",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "hyfun-cloud-gaming",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-11-21",
+      "version": "1.3.28.261121",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_action"
+      ],
+      "category": {
+        "name": "Action",
+        "slug": "game_action"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/tank-busters/com.tank.busters",
+      "developer": "",
+      "download": "https://apkpure.com/tank-busters/com.tank.busters/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/tank-busters/com.tank.busters/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "1K+",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLnRhbmsuYnVzdGVyc19pY29uXzE3ODgyMjk5NjZfMDAw/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Tank Busters: Cannon Battle",
+      "package": "com.tank.busters",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "tank-busters",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_action"
+      ],
+      "category": {
+        "name": "Action",
+        "slug": "game_action"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/tekken-3-game/com.androidapks.tekken3",
+      "developer": "",
+      "download": "https://apkpure.com/tekken-3-game/com.androidapks.tekken3/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/tekken-3-game/com.androidapks.tekken3/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Tekken 3",
+      "package": "com.androidapks.tekken3",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "tekken-3-game",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 5
+  }
+}

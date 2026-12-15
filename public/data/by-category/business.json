@@ -1,0 +1,54 @@
+{
+  "category": {
+    "api_url": "/api/categories/business",
+    "app_count": 1,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmFwcC5kaWdpbHl6cl9pY29uXzE3NzI1MzU5MjFfMDYz/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Business",
+    "slug": "business",
+    "url": "https://apkpure.com/business"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "business"
+      ],
+      "category": {
+        "name": "Business",
+        "slug": "business"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/digilyzr-eway/com.app.digilyzr",
+      "developer": "",
+      "download": "https://apkpure.com/digilyzr-eway/com.app.digilyzr/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/digilyzr-eway/com.app.digilyzr/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmFwcC5kaWdpbHl6cl9pY29uXzE3NzI1MzU5MjFfMDYz/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "DIGILYZR eWay",
+      "package": "com.app.digilyzr",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "digilyzr-eway",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-12-04",
+      "version": "15.1.3",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 1
+  }
+}

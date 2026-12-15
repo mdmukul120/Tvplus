@@ -1,0 +1,54 @@
+{
+  "category": {
+    "api_url": "/api/categories/health_and_fitness",
+    "app_count": 1,
+    "group": "apps",
+    "icon": "",
+    "name": "Health & Fitness",
+    "slug": "health_and_fitness",
+    "url": "https://apkpure.com/health_and_fitness"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "health_and_fitness"
+      ],
+      "category": {
+        "name": "Health & Fitness",
+        "slug": "health_and_fitness"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/531-workout-log-keylifts/com.ultimate531",
+      "developer": "",
+      "download": "https://apkpure.com/531-workout-log-keylifts/com.ultimate531/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/531-workout-log-keylifts/com.ultimate531/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "1K+",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "531 Workout Log - KeyLifts",
+      "package": "com.ultimate531",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "531-workout-log-keylifts",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 1
+  }
+}

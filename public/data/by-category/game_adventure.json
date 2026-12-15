@@ -1,0 +1,54 @@
+{
+  "category": {
+    "api_url": "/api/categories/game_adventure",
+    "app_count": 1,
+    "group": "games",
+    "icon": "",
+    "name": "Adventure",
+    "slug": "game_adventure",
+    "url": "https://apkpure.com/game_adventure"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "game_adventure"
+      ],
+      "category": {
+        "name": "Adventure",
+        "slug": "game_adventure"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/roblox-vng-game/com.roblox.client.vnggames",
+      "developer": "",
+      "download": "https://apkpure.com/roblox-vng-game/com.roblox.client.vnggames/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/roblox-vng-game/com.roblox.client.vnggames/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Roblox VN",
+      "package": "com.roblox.client.vnggames",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "roblox-vng-game",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/game_music",
+    "app_count": 0,
+    "group": "games",
+    "icon": "",
+    "name": "Music",
+    "slug": "game_music",
+    "url": "https://apkpure.com/game_music"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

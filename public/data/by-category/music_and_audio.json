@@ -1,0 +1,54 @@
+{
+  "category": {
+    "api_url": "/api/categories/music_and_audio",
+    "app_count": 1,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLnNwb3RpZnkubXVzaWNfaWNvbl8xNzgxNTQ0OTA0XzAzMg/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Music & Audio",
+    "slug": "music_and_audio",
+    "url": "https://apkpure.com/music_and_audio"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "music_and_audio"
+      ],
+      "category": {
+        "name": "Music & Audio",
+        "slug": "music_and_audio"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/spotify-app/com.spotify.music",
+      "developer": "Spotify AB",
+      "download": "https://apkpure.com/spotify-app/com.spotify.music/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/spotify-app/com.spotify.music/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "apps",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLnNwb3RpZnkubXVzaWNfaWNvbl8xNzgxNTQ0OTA0XzAzMg/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Spotify: Music and Podcasts",
+      "package": "com.spotify.music",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "spotify-app",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-12-08",
+      "version": "9.2.8.2987",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 1
+  }
+}

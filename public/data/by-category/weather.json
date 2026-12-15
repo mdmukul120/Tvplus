@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/weather",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Weather",
+    "slug": "weather",
+    "url": "https://apkpure.com/weather"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/maps_and_navigation",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Maps & Navigation",
+    "slug": "maps_and_navigation",
+    "url": "https://apkpure.com/maps_and_navigation"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

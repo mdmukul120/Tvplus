@@ -1,0 +1,1 @@
+"""APKPure catalog scraper package."""

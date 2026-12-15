@@ -1,7 +1,7 @@
 'use strict';
 
-const { getStore } = require('./_lib/store');
-const { ok, fail, method, query } = require('./_lib/http');
+const { getStore } = require('../_lib/store');
+const { ok, fail, method, query } = require('../_lib/http');
 
 module.exports = async (req, res) => {
   if (!method(req, res)) return;

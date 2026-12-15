@@ -1,0 +1,128 @@
+{
+  "category": {
+    "api_url": "/api/categories/game_simulation",
+    "app_count": 3,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLm9semhhcy5jYXJwYXJraW5nLm11bHR5cGxheWVyX2ljb25fMTc4MjUzODg4OF8wMDg/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Simulation",
+    "slug": "game_simulation",
+    "url": "https://apkpure.com/game_simulation"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "game_simulation"
+      ],
+      "category": {
+        "name": "Simulation",
+        "slug": "game_simulation"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/car-parking-multiplayer-game/com.olzhas.carparking.multyplayer",
+      "developer": "olzhass",
+      "download": "https://apkpure.com/car-parking-multiplayer-game/com.olzhas.carparking.multyplayer/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/car-parking-multiplayer-game/com.olzhas.carparking.multyplayer/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "10M+",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLm9semhhcy5jYXJwYXJraW5nLm11bHR5cGxheWVyX2ljb25fMTc4MjUzODg4OF8wMDg/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Car Parking Multiplayer",
+      "package": "com.olzhas.carparking.multyplayer",
+      "rating": 8.5,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "car-parking-multiplayer-game",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_simulation"
+      ],
+      "category": {
+        "name": "Simulation",
+        "slug": "game_simulation"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/car-parking-multiplayer-2/com.olzhas.carparking.multyplayer2",
+      "developer": "olzhass",
+      "download": "https://apkpure.com/car-parking-multiplayer-2/com.olzhas.carparking.multyplayer2/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/car-parking-multiplayer-2/com.olzhas.carparking.multyplayer2/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLm9semhhcy5jYXJwYXJraW5nLm11bHR5cGxheWVyMl9pY29uXzE3ODgyNDU1NjJfMDMy/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Car Parking Multiplayer 2",
+      "package": "com.olzhas.carparking.multyplayer2",
+      "rating": 9.0,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "car-parking-multiplayer-2",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_simulation"
+      ],
+      "category": {
+        "name": "Simulation",
+        "slug": "game_simulation"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/rthd-offroad-online-game/com.HeavyMental.RTHD",
+      "developer": "",
+      "download": "https://apkpure.com/rthd-offroad-online-game/com.HeavyMental.RTHD/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/rthd-offroad-online-game/com.HeavyMental.RTHD/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "100K+",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLkhlYXZ5TWVudGFsLlJUSERfaWNvbl8xNzgzMjA5Mjg0XzA5NQ/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "RTHD Offroad online game",
+      "package": "com.HeavyMental.RTHD",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "rthd-offroad-online-game",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 3
+  }
+}

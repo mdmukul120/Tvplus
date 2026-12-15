@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/finance",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Finance",
+    "slug": "finance",
+    "url": "https://apkpure.com/finance"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

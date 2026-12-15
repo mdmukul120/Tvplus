@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/lifestyle",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Lifestyle",
+    "slug": "lifestyle",
+    "url": "https://apkpure.com/lifestyle"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

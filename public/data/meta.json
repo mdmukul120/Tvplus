@@ -1,0 +1,22 @@
+{
+  "app_count": 86,
+  "category_count": 49,
+  "crawl": {
+    "blocked": 0,
+    "duration_seconds": 0,
+    "errors": 0,
+    "fetched": 0,
+    "max_apps": 86,
+    "note": "Bootstrap snapshot captured from APKPure public listing pages; the scheduled crawler replaces it.",
+    "pages_per_category": 0,
+    "robots": "https://apkpure.com/robots.txt",
+    "transports": [
+      "seed"
+    ]
+  },
+  "data_hash": "2361ecc4a7e8e44ca6b1d632f1db3a3600baf218006b914743f0a1842be7f2bc",
+  "generated_at": "2026-12-15T12:17:03Z",
+  "new_updates": 0,
+  "schema_version": 1,
+  "source": "https://m.apkpure.com/"
+}
