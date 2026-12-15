@@ -38,6 +38,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -86,8 +88,6 @@ jobs:
 
       - name: Trigger Vercel production deploy (optional)
         if: steps.scrape.outcome == 'success' && env.VERCEL_DEPLOY_HOOK_URL != ''
-        env:
-          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
         run: |
           curl -fsS -X POST "$VERCEL_DEPLOY_HOOK_URL" | head -c 500
           echo "Vercel deploy hook triggered."
