@@ -91,7 +91,7 @@ public/data/*.json  ──commit──▶  GitHub repository
 4. **API runtime:** প্রতিটি serverless function `raw.githubusercontent.com` থেকে `main` ও এই ব্রাঞ্চের সবচেয়ে নতুন `meta.json` খুঁজে নেয় (৫ মিনিট ক্যাশ) — অর্থাৎ নতুন ডেটা কমিট হলেই endpoint আপডেট হয়ে যায়, নতুন ডিপ্লয় না হলেও। GitHub নাগালে না এলে ডিপ্লয়মেন্টের সাথে বান্ডেল করা স্ন্যাপশট ব্যবহার হয়।
 5. **Vercel Cron** (`vercel.json`) প্রতিদিন `/api/refresh` ডাকে যাতে ক্যাশ ওয়ার্ম থাকে।
 
-> **GitHub নোট:** `schedule` ইভেন্ট শুধুমাত্র repository-র **default branch** (`main`)-এ চলে। তাই এই ব্রাঞ্চ থেকে `main`-এ একটি PR খোলা আছে; PR মার্জ হলেই ৬ ঘণ্টার cron নিজে থেকে চলবে। এছাড়া GitHub ৬০ দিন নিষ্ক্রিয় থাকলে schedule বন্ধ করে দেয় — মাঝে মাঝে একটি কমিট/ম্যানুয়াল রান রাখুন।
+> **GitHub নোট:** `schedule` ইভেন্ট শুধুমাত্র repository-র **default branch** (`main`)-এ চলে। তাই এই ব্রাঞ্চ থেকে `main`-এ [PR #1](https://github.com/mdmukul120/Tvplus/pull/1) খোলা আছে; PR মার্জ হলেই ৬ ঘণ্টার cron নিজে থেকে চলবে। এছাড়া GitHub ৬০ দিন নিষ্ক্রিয় থাকলে schedule বন্ধ করে দেয় — মাঝে মাঝে একটি কমিট/ম্যানুয়াল রান রাখুন।
 
 ### ম্যানুয়ালি ডেটা রিফ্রেশ
 
