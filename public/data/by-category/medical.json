@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/medical",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Medical",
+    "slug": "medical",
+    "url": "https://apkpure.com/medical"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

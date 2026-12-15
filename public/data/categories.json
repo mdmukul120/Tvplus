@@ -1,0 +1,443 @@
+[
+  {
+    "api_url": "/api/categories/art_and_design",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Art & Design",
+    "slug": "art_and_design",
+    "url": "https://apkpure.com/art_and_design"
+  },
+  {
+    "api_url": "/api/categories/auto_and_vehicles",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Auto & Vehicles",
+    "slug": "auto_and_vehicles",
+    "url": "https://apkpure.com/auto_and_vehicles"
+  },
+  {
+    "api_url": "/api/categories/beauty",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Beauty",
+    "slug": "beauty",
+    "url": "https://apkpure.com/beauty"
+  },
+  {
+    "api_url": "/api/categories/books_and_reference",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Books & Reference",
+    "slug": "books_and_reference",
+    "url": "https://apkpure.com/books_and_reference"
+  },
+  {
+    "api_url": "/api/categories/business",
+    "app_count": 1,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmFwcC5kaWdpbHl6cl9pY29uXzE3NzI1MzU5MjFfMDYz/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Business",
+    "slug": "business",
+    "url": "https://apkpure.com/business"
+  },
+  {
+    "api_url": "/api/categories/comics",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Comics",
+    "slug": "comics",
+    "url": "https://apkpure.com/comics"
+  },
+  {
+    "api_url": "/api/categories/communication",
+    "app_count": 19,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/cGwucnMuc2lwLnNvZnRwaG9uZS5uZXdhcHBfaWNvbl8xNzgwNTEwNzIyXzA2MQ/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Communication",
+    "slug": "communication",
+    "url": "https://apkpure.com/communication"
+  },
+  {
+    "api_url": "/api/categories/dating",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Dating",
+    "slug": "dating",
+    "url": "https://apkpure.com/dating"
+  },
+  {
+    "api_url": "/api/categories/education",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Education",
+    "slug": "education",
+    "url": "https://apkpure.com/education"
+  },
+  {
+    "api_url": "/api/categories/entertainment",
+    "app_count": 4,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLnNoYXJwZXJzdHVkaW8uZ3lyb3BhZF9pY29uXzE3OTE2MDMyOTJfMDMy/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Entertainment",
+    "slug": "entertainment",
+    "url": "https://apkpure.com/entertainment"
+  },
+  {
+    "api_url": "/api/categories/events",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Events",
+    "slug": "events",
+    "url": "https://apkpure.com/events"
+  },
+  {
+    "api_url": "/api/categories/finance",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Finance",
+    "slug": "finance",
+    "url": "https://apkpure.com/finance"
+  },
+  {
+    "api_url": "/api/categories/food_and_drink",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Food & Drink",
+    "slug": "food_and_drink",
+    "url": "https://apkpure.com/food_and_drink"
+  },
+  {
+    "api_url": "/api/categories/health_and_fitness",
+    "app_count": 1,
+    "group": "apps",
+    "icon": "",
+    "name": "Health & Fitness",
+    "slug": "health_and_fitness",
+    "url": "https://apkpure.com/health_and_fitness"
+  },
+  {
+    "api_url": "/api/categories/house_and_home",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "House & Home",
+    "slug": "house_and_home",
+    "url": "https://apkpure.com/house_and_home"
+  },
+  {
+    "api_url": "/api/categories/libraries_and_demo",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Libraries & Demo",
+    "slug": "libraries_and_demo",
+    "url": "https://apkpure.com/libraries_and_demo"
+  },
+  {
+    "api_url": "/api/categories/lifestyle",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Lifestyle",
+    "slug": "lifestyle",
+    "url": "https://apkpure.com/lifestyle"
+  },
+  {
+    "api_url": "/api/categories/maps_and_navigation",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Maps & Navigation",
+    "slug": "maps_and_navigation",
+    "url": "https://apkpure.com/maps_and_navigation"
+  },
+  {
+    "api_url": "/api/categories/medical",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Medical",
+    "slug": "medical",
+    "url": "https://apkpure.com/medical"
+  },
+  {
+    "api_url": "/api/categories/music_and_audio",
+    "app_count": 1,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLnNwb3RpZnkubXVzaWNfaWNvbl8xNzgxNTQ0OTA0XzAzMg/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Music & Audio",
+    "slug": "music_and_audio",
+    "url": "https://apkpure.com/music_and_audio"
+  },
+  {
+    "api_url": "/api/categories/news_and_magazines",
+    "app_count": 1,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLnR3aXR0ZXIuYW5kcm9pZF9pY29uX2lkXzE3Nzg2MDA5ODJfMDUz/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "News & Magazines",
+    "slug": "news_and_magazines",
+    "url": "https://apkpure.com/news_and_magazines"
+  },
+  {
+    "api_url": "/api/categories/parenting",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Parenting",
+    "slug": "parenting",
+    "url": "https://apkpure.com/parenting"
+  },
+  {
+    "api_url": "/api/categories/personalization",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Personalization",
+    "slug": "personalization",
+    "url": "https://apkpure.com/personalization"
+  },
+  {
+    "api_url": "/api/categories/photography",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Photography",
+    "slug": "photography",
+    "url": "https://apkpure.com/photography"
+  },
+  {
+    "api_url": "/api/categories/productivity",
+    "app_count": 7,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmludHNpZy5jYW1zY2FubmVyX2ljb25fMTc2MTIyNjE3NF8wNzM/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Productivity",
+    "slug": "productivity",
+    "url": "https://apkpure.com/productivity"
+  },
+  {
+    "api_url": "/api/categories/shopping",
+    "app_count": 10,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLnNob3BlZS52bl9pY29uXzE3OTAzNzUzNjlfMDIx/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Shopping",
+    "slug": "shopping",
+    "url": "https://apkpure.com/shopping"
+  },
+  {
+    "api_url": "/api/categories/social",
+    "app_count": 4,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmZhY2Vib29rLmthdGFuYV9pY29uXzE3ODA5NDQ4MzBfMDAy/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Social",
+    "slug": "social",
+    "url": "https://apkpure.com/social"
+  },
+  {
+    "api_url": "/api/categories/sports",
+    "app_count": 1,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLnRvcGdvbGYubW9iaWxlX2ljb25fMTc4MTIzODY5N18wMTY/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Sports",
+    "slug": "sports",
+    "url": "https://apkpure.com/sports"
+  },
+  {
+    "api_url": "/api/categories/tools",
+    "app_count": 7,
+    "group": "apps",
+    "icon": "",
+    "name": "Tools",
+    "slug": "tools",
+    "url": "https://apkpure.com/tools"
+  },
+  {
+    "api_url": "/api/categories/travel_and_local",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Travel & Local",
+    "slug": "travel_and_local",
+    "url": "https://apkpure.com/travel_and_local"
+  },
+  {
+    "api_url": "/api/categories/video_players",
+    "app_count": 4,
+    "group": "apps",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmxlbW9uLmx2b3ZlcnNlYXNfaWNvbl8xNzY4MzIwMDQyXzA2Ng/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Video Players & Editors",
+    "slug": "video_players",
+    "url": "https://apkpure.com/video_players"
+  },
+  {
+    "api_url": "/api/categories/weather",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Weather",
+    "slug": "weather",
+    "url": "https://apkpure.com/weather"
+  },
+  {
+    "api_url": "/api/categories/game_action",
+    "app_count": 5,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmR0cy5mcmVlZmlyZW1heF9pY29uXzE3OTU2ODk5MTBfMDQz/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Action",
+    "slug": "game_action",
+    "url": "https://apkpure.com/game_action"
+  },
+  {
+    "api_url": "/api/categories/game_adventure",
+    "app_count": 1,
+    "group": "games",
+    "icon": "",
+    "name": "Adventure",
+    "slug": "game_adventure",
+    "url": "https://apkpure.com/game_adventure"
+  },
+  {
+    "api_url": "/api/categories/game_arcade",
+    "app_count": 0,
+    "group": "games",
+    "icon": "",
+    "name": "Arcade",
+    "slug": "game_arcade",
+    "url": "https://apkpure.com/game_arcade"
+  },
+  {
+    "api_url": "/api/categories/game_board",
+    "app_count": 0,
+    "group": "games",
+    "icon": "",
+    "name": "Board",
+    "slug": "game_board",
+    "url": "https://apkpure.com/game_board"
+  },
+  {
+    "api_url": "/api/categories/game_card",
+    "app_count": 0,
+    "group": "games",
+    "icon": "",
+    "name": "Card",
+    "slug": "game_card",
+    "url": "https://apkpure.com/game_card"
+  },
+  {
+    "api_url": "/api/categories/game_casino",
+    "app_count": 0,
+    "group": "games",
+    "icon": "",
+    "name": "Casino",
+    "slug": "game_casino",
+    "url": "https://apkpure.com/game_casino"
+  },
+  {
+    "api_url": "/api/categories/game_casual",
+    "app_count": 1,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLkZpdmVrcmFELkJvaW5nQm9pbmdBbmltYWxzX2ljb25fMTc4NjY5NTc5MV8wMTM/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Casual",
+    "slug": "game_casual",
+    "url": "https://apkpure.com/game_casual"
+  },
+  {
+    "api_url": "/api/categories/game_educational",
+    "app_count": 0,
+    "group": "games",
+    "icon": "",
+    "name": "Educational",
+    "slug": "game_educational",
+    "url": "https://apkpure.com/game_educational"
+  },
+  {
+    "api_url": "/api/categories/game_music",
+    "app_count": 0,
+    "group": "games",
+    "icon": "",
+    "name": "Music",
+    "slug": "game_music",
+    "url": "https://apkpure.com/game_music"
+  },
+  {
+    "api_url": "/api/categories/game_puzzle",
+    "app_count": 4,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmdyYW5kZ2FtZXMuY2F0YmxvY2tqYW1faWNvbl8xNzg4ODY0MzkwXzA4Nw/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Puzzle",
+    "slug": "game_puzzle",
+    "url": "https://apkpure.com/game_puzzle"
+  },
+  {
+    "api_url": "/api/categories/game_racing",
+    "app_count": 2,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLlB0cm9uUGxheURpZ2l0YWwuRXRpa2V0VG9mYXNrX2ljb25fMTc4MzQ3MzM0NV8wMTQ/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Racing",
+    "slug": "game_racing",
+    "url": "https://apkpure.com/game_racing"
+  },
+  {
+    "api_url": "/api/categories/game_role_playing",
+    "app_count": 2,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLm5zcGdhbWVzLmR1bmdlb25zbGFzaGVyX2ljb25fMTc5NTA1NjA2MV8wOTE/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Role Playing",
+    "slug": "game_role_playing",
+    "url": "https://apkpure.com/game_role_playing"
+  },
+  {
+    "api_url": "/api/categories/game_simulation",
+    "app_count": 3,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLm9semhhcy5jYXJwYXJraW5nLm11bHR5cGxheWVyX2ljb25fMTc4MjUzODg4OF8wMDg/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Simulation",
+    "slug": "game_simulation",
+    "url": "https://apkpure.com/game_simulation"
+  },
+  {
+    "api_url": "/api/categories/game_sports",
+    "app_count": 5,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmZpcnN0dG91Y2hnYW1lcy5kbHM3X2ljb25fMTc5NjI5MjMyNl8wMTc/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Sports",
+    "slug": "game_sports",
+    "url": "https://apkpure.com/game_sports"
+  },
+  {
+    "api_url": "/api/categories/game_strategy",
+    "app_count": 2,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLnBocy5nbG9iYWxfaWNvbl8xNzYxODA1NjU3XzAwOA/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Strategy",
+    "slug": "game_strategy",
+    "url": "https://apkpure.com/game_strategy"
+  },
+  {
+    "api_url": "/api/categories/game_trivia",
+    "app_count": 0,
+    "group": "games",
+    "icon": "",
+    "name": "Trivia",
+    "slug": "game_trivia",
+    "url": "https://apkpure.com/game_trivia"
+  },
+  {
+    "api_url": "/api/categories/game_word",
+    "app_count": 1,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmZ1Z28ud293X2ljb25fMTc4MTE5NzQyM18wNzI/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Word",
+    "slug": "game_word",
+    "url": "https://apkpure.com/game_word"
+  }
+]

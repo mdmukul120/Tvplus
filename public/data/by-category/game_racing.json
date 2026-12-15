@@ -1,0 +1,91 @@
+{
+  "category": {
+    "api_url": "/api/categories/game_racing",
+    "app_count": 2,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLlB0cm9uUGxheURpZ2l0YWwuRXRpa2V0VG9mYXNrX2ljb25fMTc4MzQ3MzM0NV8wMTQ/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Racing",
+    "slug": "game_racing",
+    "url": "https://apkpure.com/game_racing"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "game_racing"
+      ],
+      "category": {
+        "name": "Racing",
+        "slug": "game_racing"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/etiket-tofask-do%C4%9Fan-%C5%9Fahin/com.PtronPlayDigital.EtiketTofask",
+      "developer": "",
+      "download": "https://apkpure.com/etiket-tofask-do%C4%9Fan-%C5%9Fahin/com.PtronPlayDigital.EtiketTofask/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/etiket-tofask-do%C4%9Fan-%C5%9Fahin/com.PtronPlayDigital.EtiketTofask/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLlB0cm9uUGxheURpZ2l0YWwuRXRpa2V0VG9mYXNrX2ljb25fMTc4MzQ3MzM0NV8wMTQ/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Etiket Tofask - Doğan Şahin",
+      "package": "com.PtronPlayDigital.EtiketTofask",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "etiket-tofask-do%C4%9Fan-%C5%9Fahin",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-11-09",
+      "version": "737",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_racing"
+      ],
+      "category": {
+        "name": "Racing",
+        "slug": "game_racing"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/static-shift-racing/com.timblojimbo.ssr",
+      "developer": "",
+      "download": "https://apkpure.com/static-shift-racing/com.timblojimbo.ssr/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/static-shift-racing/com.timblojimbo.ssr/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "200K+",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLnRpbWJsb2ppbWJvLjNzcl9pY29uXzE3ODI2MDEwMTJfMDUz/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Static Shift Racing",
+      "package": "com.timblojimbo.ssr",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "static-shift-racing",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 2
+  }
+}

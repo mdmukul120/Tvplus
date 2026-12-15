@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/house_and_home",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "House & Home",
+    "slug": "house_and_home",
+    "url": "https://apkpure.com/house_and_home"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

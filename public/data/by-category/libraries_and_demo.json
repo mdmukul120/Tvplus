@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/libraries_and_demo",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Libraries & Demo",
+    "slug": "libraries_and_demo",
+    "url": "https://apkpure.com/libraries_and_demo"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

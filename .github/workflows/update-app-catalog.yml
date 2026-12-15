@@ -1,0 +1,93 @@
+name: Refresh APK Catalog
+
+# Scheduled workflows run on the repository's default branch (main).
+# The push trigger keeps this feature branch in sync while it is being developed.
+on:
+  schedule:
+    - cron: '30 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      pages_per_category:
+        description: 'Listing pages to crawl per category'
+        required: false
+        default: '3'
+      max_apps:
+        description: 'Maximum number of app detail pages to fetch'
+        required: false
+        default: '500'
+      transports:
+        description: 'Comma separated fetch transports (direct,jina,proxy,cache)'
+        required: false
+        default: 'direct,jina'
+  push:
+    branches:
+      - arena/4411593f-tvplus
+    paths:
+      - 'scraper/**'
+      - 'scripts/build_seed.py'
+      - '.github/workflows/update-app-catalog.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk-catalog-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Crawl APKPure and rebuild JSON snapshots
+        id: scrape
+        continue-on-error: true
+        env:
+          APKPURE_PAGES: ${{ inputs.pages_per_category || '3' }}
+          APKPURE_MAX_APPS: ${{ inputs.max_apps || '500' }}
+          APKPURE_TRANSPORT: ${{ inputs.transports || 'direct,jina' }}
+          APKPURE_PROXY_URL: ${{ secrets.APKPURE_PROXY_URL }}
+          APKPURE_DELAY: '0.7'
+          APKPURE_TIMEOUT: '12'
+          APKPURE_RETRIES: '0'
+        run: python3 -m scraper.apkpure --output-dir public/data
+
+      - name: Keep the last good snapshot when the source is blocked
+        if: steps.scrape.outcome != 'success'
+        run: |
+          echo "::warning::APKPure blocked this runner (Cloudflare challenge). Keeping the committed snapshot; the API keeps serving it."
+          echo "Configure a working transport with the APKPURE_PROXY_URL secret, or run the scraper from a residential network." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit refreshed catalog
+        if: steps.scrape.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data
+          if git diff --cached --quiet; then
+            echo "No app changes detected in this run."
+            exit 0
+          fi
+          git commit -m "chore(catalog): auto-refresh app data [skip ci]"
+          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Trigger Vercel production deploy (optional)
+        if: steps.scrape.outcome == 'success' && env.VERCEL_DEPLOY_HOOK_URL != ''
+        env:
+          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          curl -fsS -X POST "$VERCEL_DEPLOY_HOOK_URL" | head -c 500
+          echo "Vercel deploy hook triggered."

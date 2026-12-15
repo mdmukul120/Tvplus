@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/books_and_reference",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Books & Reference",
+    "slug": "books_and_reference",
+    "url": "https://apkpure.com/books_and_reference"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

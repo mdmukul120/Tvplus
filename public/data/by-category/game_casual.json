@@ -1,0 +1,54 @@
+{
+  "category": {
+    "api_url": "/api/categories/game_casual",
+    "app_count": 1,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLkZpdmVrcmFELkJvaW5nQm9pbmdBbmltYWxzX2ljb25fMTc4NjY5NTc5MV8wMTM/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Casual",
+    "slug": "game_casual",
+    "url": "https://apkpure.com/game_casual"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "game_casual"
+      ],
+      "category": {
+        "name": "Casual",
+        "slug": "game_casual"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/boing-boing-animals/com.FivekraD.BoingBoingAnimals",
+      "developer": "",
+      "download": "https://apkpure.com/boing-boing-animals/com.FivekraD.BoingBoingAnimals/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/boing-boing-animals/com.FivekraD.BoingBoingAnimals/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLkZpdmVrcmFELkJvaW5nQm9pbmdBbmltYWxzX2ljb25fMTc4NjY5NTc5MV8wMTM/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Boing Boing Animals",
+      "package": "com.FivekraD.BoingBoingAnimals",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "boing-boing-animals",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-11-13",
+      "version": "1.4.30",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 1
+  }
+}

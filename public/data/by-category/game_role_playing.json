@@ -1,0 +1,91 @@
+{
+  "category": {
+    "api_url": "/api/categories/game_role_playing",
+    "app_count": 2,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLm5zcGdhbWVzLmR1bmdlb25zbGFzaGVyX2ljb25fMTc5NTA1NjA2MV8wOTE/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Role Playing",
+    "slug": "game_role_playing",
+    "url": "https://apkpure.com/game_role_playing"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "game_role_playing"
+      ],
+      "category": {
+        "name": "Role Playing",
+        "slug": "game_role_playing"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/dungeon-slasher-action-rpg/com.nspgames.dungeonslasher",
+      "developer": "NSP Games",
+      "download": "https://apkpure.com/dungeon-slasher-action-rpg/com.nspgames.dungeonslasher/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/dungeon-slasher-action-rpg/com.nspgames.dungeonslasher/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLm5zcGdhbWVzLmR1bmdlb25zbGFzaGVyX2ljb25fMTc5NTA1NjA2MV8wOTE/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Dungeon Slasher: Action RPG",
+      "package": "com.nspgames.dungeonslasher",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "dungeon-slasher-action-rpg",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_role_playing"
+      ],
+      "category": {
+        "name": "Role Playing",
+        "slug": "game_role_playing"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/silver-palace/com.elementagames.silverpalace.google",
+      "developer": "Elementa Games",
+      "download": "https://apkpure.com/silver-palace/com.elementagames.silverpalace.google/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/silver-palace/com.elementagames.silverpalace.google/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmVsZW1lbnRhZ2FtZXMuc2lsdmVycGFsYWNlLmdvb2dsZV9pY29uXzE3ODc5NjUzMTlfMDY5/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Silver Palace",
+      "package": "com.elementagames.silverpalace.google",
+      "rating": 6.0,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "silver-palace",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 2
+  }
+}

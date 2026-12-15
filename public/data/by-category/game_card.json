@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/game_card",
+    "app_count": 0,
+    "group": "games",
+    "icon": "",
+    "name": "Card",
+    "slug": "game_card",
+    "url": "https://apkpure.com/game_card"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "category": {
+    "api_url": "/api/categories/game_sports",
+    "app_count": 5,
+    "group": "games",
+    "icon": "https://image.winudf.com/v2/image1/Y29tLmZpcnN0dG91Y2hnYW1lcy5kbHM3X2ljb25fMTc5NjI5MjMyNl8wMTc/icon.webp?w=204&fakeurl=1&type=.webp",
+    "name": "Sports",
+    "slug": "game_sports",
+    "url": "https://apkpure.com/game_sports"
+  },
+  "data": [
+    {
+      "banner": "",
+      "categories": [
+        "game_sports"
+      ],
+      "category": {
+        "name": "Sports",
+        "slug": "game_sports"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/dream-league-soccer-game/com.firsttouchgames.dls7",
+      "developer": "First Touch Games Ltd.",
+      "download": "https://apkpure.com/dream-league-soccer-game/com.firsttouchgames.dls7/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/dream-league-soccer-game/com.firsttouchgames.dls7/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmZpcnN0dG91Y2hnYW1lcy5kbHM3X2ljb25fMTc5NjI5MjMyNl8wMTc/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Dream League Soccer 2027",
+      "package": "com.firsttouchgames.dls7",
+      "rating": 7.5,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "dream-league-soccer-game",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_sports"
+      ],
+      "category": {
+        "name": "Sports",
+        "slug": "game_sports"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/ea-sports-fc-mobile-26/com.ea.gp.fifamobile",
+      "developer": "ELECTRONIC ARTS",
+      "download": "https://apkpure.com/ea-sports-fc-mobile-26/com.ea.gp.fifamobile/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/ea-sports-fc-mobile-26/com.ea.gp.fifamobile/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "20M+",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmVhLmdwLmZpZmFtb2JpbGVfaWNvbl9lcy1FU18xNzkwMjE2NzIzXzAyOA/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "EA SPORTS FC Soccer Mobile 27",
+      "package": "com.ea.gp.fifamobile",
+      "rating": 7.9,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "ea-sports-fc-mobile-26",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_sports"
+      ],
+      "category": {
+        "name": "Sports",
+        "slug": "game_sports"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/efootball-2026-mobile-android-app/jp.konami.pesam",
+      "developer": "KONAMI",
+      "download": "https://apkpure.com/efootball-2026-mobile-android-app/jp.konami.pesam/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/efootball-2026-mobile-android-app/jp.konami.pesam/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/anAua29uYW1pLnBlc2FtX2ljb25fMTc4NzIwNjkwM18wMTk/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "eFootball 2027",
+      "package": "jp.konami.pesam",
+      "rating": 8.6,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "efootball-2026-mobile-android-app",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_sports"
+      ],
+      "category": {
+        "name": "Sports",
+        "slug": "game_sports"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/embabi-games/com.footballauction.app",
+      "developer": "",
+      "download": "https://apkpure.com/embabi-games/com.footballauction.app/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/embabi-games/com.footballauction.app/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "https://image.winudf.com/v2/image1/Y29tLmZvb3RiYWxsYXVjdGlvbi5hcHBfaWNvbl8xNzk2Nzk3MDE4XzAzMQ/icon.webp?w=204&fakeurl=1&type=.webp",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Embabi Games",
+      "package": "com.footballauction.app",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "embabi-games",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "2026-12-14",
+      "version": "1.3.97",
+      "whats_new": ""
+    },
+    {
+      "banner": "",
+      "categories": [
+        "game_sports"
+      ],
+      "category": {
+        "name": "Sports",
+        "slug": "game_sports"
+      },
+      "content_rating": "",
+      "description": "",
+      "detail_url": "https://apkpure.com/winline-ru/ru.winline.android",
+      "developer": "",
+      "download": "https://apkpure.com/winline-ru/ru.winline.android/download",
+      "download_count": 0,
+      "download_page": "https://apkpure.com/winline-ru/ru.winline.android/download",
+      "download_type": "APK",
+      "download_url": "",
+      "downloads": "1K+",
+      "first_seen": "2026-12-15T12:17:03Z",
+      "group": "games",
+      "icon": "",
+      "last_changed": "2026-12-15T12:17:03Z",
+      "name": "Winline RU",
+      "package": "ru.winline.android",
+      "rating": null,
+      "rating_count": null,
+      "requires_android": "",
+      "screenshots": [],
+      "size": "",
+      "size_bytes": 0,
+      "slug": "winline-ru",
+      "source": "https://m.apkpure.com/",
+      "updated_on": "",
+      "version": "",
+      "whats_new": ""
+    }
+  ],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 5
+  }
+}

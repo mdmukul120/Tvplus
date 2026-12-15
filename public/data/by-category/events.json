@@ -1,0 +1,16 @@
+{
+  "category": {
+    "api_url": "/api/categories/events",
+    "app_count": 0,
+    "group": "apps",
+    "icon": "",
+    "name": "Events",
+    "slug": "events",
+    "url": "https://apkpure.com/events"
+  },
+  "data": [],
+  "meta": {
+    "generated_at": "2026-12-15T12:17:03Z",
+    "total": 0
+  }
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>APKPure App Catalog API — ডকুমেন্টেশন</title>
+<style>
+  :root { color-scheme: dark; --bg:#0b1020; --panel:#131a2e; --line:#26314f; --txt:#e8edfb; --muted:#94a3c4; --accent:#6ee7b7; --accent2:#7aa2ff; }
+  * { box-sizing:border-box }
+  body { margin:0; font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif; background:radial-gradient(1100px 600px at 15% -10%,#1b2a55 0%,transparent 60%),var(--bg); color:var(--txt) }
+  a { color:var(--accent2); text-decoration:none } a:hover { text-decoration:underline }
+  .wrap { max-width:1120px; margin:0 auto; padding:32px 20px 80px }
+  header { padding:38px 0 22px }
+  .badge { display:inline-flex; gap:8px; align-items:center; border:1px solid var(--line); background:#101832; padding:6px 12px; border-radius:99px; font-size:12px; color:var(--muted) }
+  .dot { width:8px; height:8px; border-radius:50%; background:#fbbf24; box-shadow:0 0 10px #fbbf24 }
+  .dot.ok { background:var(--accent); box-shadow:0 0 10px var(--accent) }
+  h1 { margin:16px 0 8px; font-size:clamp(28px,4vw,44px); letter-spacing:-.02em }
+  h1 span { background:linear-gradient(90deg,var(--accent),var(--accent2)); -webkit-background-clip:text; background-clip:text; color:transparent }
+  .lead { color:var(--muted); max-width:760px; margin:0 }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:26px 0 }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px 18px }
+  .card .num { font-size:26px; font-weight:700; color:var(--accent) }
+  .card .lbl { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em }
+  section { margin:34px 0 }
+  h2 { font-size:20px; margin:0 0 14px; display:flex; align-items:center; gap:10px }
+  h2::before { content:""; width:4px; height:20px; border-radius:4px; background:var(--accent2) }
+  table { width:100%; border-collapse:collapse; background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden }
+  td,th { text-align:left; padding:11px 14px; border-bottom:1px solid var(--line); vertical-align:top }
+  tr:last-child td { border-bottom:0 }
+  code, .mono { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:13px; color:var(--accent) }
+  .desc { color:var(--muted); font-size:13px }
+  .chips { display:flex; flex-wrap:wrap; gap:8px }
+  .chip { border:1px solid var(--line); background:#101832; color:var(--txt); padding:7px 12px; border-radius:99px; cursor:pointer; font-size:13px }
+  .chip:hover,.chip.active { border-color:var(--accent); color:var(--accent) }
+  .chip small { color:var(--muted); margin-left:6px }
+  .searchbar { display:flex; gap:10px; margin-bottom:16px }
+  input[type=search] { flex:1; padding:13px 16px; border-radius:12px; border:1px solid var(--line); background:#0e1528; color:var(--txt); font:inherit; outline:none }
+  input[type=search]:focus { border-color:var(--accent2) }
+  button.primary { padding:12px 20px; border:0; border-radius:12px; background:linear-gradient(90deg,var(--accent),var(--accent2)); color:#08122b; font-weight:700; cursor:pointer }
+  .apps { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px }
+  .app { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px; display:flex; gap:12px; min-width:0 }
+  .app img { width:56px; height:56px; border-radius:13px; background:#0b1020; object-fit:cover; flex:none }
+  .app .body { min-width:0; flex:1 }
+  .app h3 { margin:0 0 3px; font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+  .app p { margin:0; font-size:12px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis }
+  .tag { display:inline-block; font-size:11px; color:var(--accent2); background:#17224a; border-radius:6px; padding:1px 6px; margin-top:6px }
+  .dl { display:inline-block; margin-top:8px; font-size:12px; font-weight:700; color:var(--accent); border:1px solid #23584a; background:#102b28; padding:4px 10px; border-radius:8px }
+  .empty { color:var(--muted); padding:22px; text-align:center; border:1px dashed var(--line); border-radius:14px }
+  .updates li { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px 14px; margin-bottom:8px; list-style:none; font-size:13px }
+  footer { margin-top:50px; color:var(--muted); font-size:12px; border-top:1px solid var(--line); padding-top:18px }
+  .notice { background:#1d2236; border:1px solid #3a4368; border-radius:12px; padding:12px 16px; color:#c9d4f5; font-size:13px }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="badge"><span class="dot" id="dot"></span><span id="statusText">স্ন্যাপশট যাচাই করা হচ্ছে…</span></div>
+    <h1><span>APKPure App Catalog</span> API</h1>
+    <p class="lead">অ্যাপ / গেমের তথ্য, ছবি (icon + screenshot), ভার্সন, সাইজ ও ডাউনলোড লিংক — ক্যাটাগরি অনুযায়ী সাজানো একটি REST API। নতুন ভার্সন বের হলে স্বয়ংক্রিয়ভাবে স্ন্যাপশট ও API আপডেট হয়।</p>
+  </header>
+
+  <div class="grid">
+    <div class="card"><div class="num" id="statApps">—</div><div class="lbl">অ্যাপ / Apps</div></div>
+    <div class="card"><div class="num" id="statCats">—</div><div class="lbl">ক্যাটাগরি</div></div>
+    <div class="card"><div class="num" id="statUpdates">—</div><div class="lbl">ভার্সন পরিবর্তন</div></div>
+    <div class="card"><div class="num" id="statTime">—</div><div class="lbl">সর্বশেষ আপডেট</div></div>
+  </div>
+
+  <section>
+    <h2>API Endpoints</h2>
+    <table>
+      <tbody>
+        <tr><td class="mono"><a href="/api">GET /api</a></td><td class="desc">সব endpoint-এর তালিকা ও ডেটার অবস্থা</td></tr>
+        <tr><td class="mono"><a href="/api/apps?limit=5">GET /api/apps</a></td><td class="desc">সব অ্যাপ। ফিল্টার: <code>category</code>, <code>group</code>, <code>q</code>, <code>developer</code>, <code>min_rating</code>; পেজিনেশন: <code>page</code>, <code>limit</code>; সর্ট: <code>sort</code>, <code>order</code>, <code>fields</code></td></tr>
+        <tr><td class="mono"><a href="/api/apps/com.whatsapp">GET /api/apps/{package}</a></td><td class="desc">একটি অ্যাপের সম্পূর্ণ তথ্য (উদা: com.whatsapp)</td></tr>
+        <tr><td class="mono"><a href="/api/categories">GET /api/categories</a></td><td class="desc">ক্যাটাগরি তালিকা + প্রতিটিতে অ্যাপ সংখ্যা</td></tr>
+        <tr><td class="mono"><a href="/api/categories/communication">GET /api/categories/{slug}</a></td><td class="desc">নির্দিষ্ট ক্যাটাগরির অ্যাপ</td></tr>
+        <tr><td class="mono"><a href="/api/search?q=whatsapp">GET /api/search?q=</a></td><td class="desc">নাম / প্যাকেজ / ডেভেলপার দিয়ে খোঁজা</td></tr>
+        <tr><td class="mono"><a href="/api/updates">GET /api/updates</a></td><td class="desc">কোন অ্যাপের ভার্সন কখন বদলেছে (change feed)</td></tr>
+        <tr><td class="mono"><a href="/api/health">GET /api/health</a></td><td class="desc">স্ন্যাপশটের বয়স, hash ও ক্রল পরিসংখ্যান</td></tr>
+        <tr><td class="mono"><a href="/api/refresh">GET /api/refresh</a></td><td class="desc">নতুন স্ন্যাপশট জোর করে লোড (Vercel Cron দ্বারা ডাকা হয়)</td></tr>
+        <tr><td class="mono"><a href="/data/apps.json">GET /data/*.json</a></td><td class="desc">কাঁচা JSON ফাইল: apps, categories, updates, meta, by-category/*</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>ক্যাটাগরি অনুযায়ী ব্রাউজ করুন</h2>
+    <div class="chips" id="chips"><span class="desc">লোড হচ্ছে…</span></div>
+  </section>
+
+  <section>
+    <h2>অ্যাপ খুঁজুন</h2>
+    <div class="searchbar">
+      <input type="search" id="q" placeholder="যেমন: WhatsApp, com.spotify.music, puzzle…" aria-label="search">
+      <button class="primary" id="searchBtn">Search</button>
+    </div>
+    <div class="apps" id="results"><div class="empty">উপরে একটি শব্দ লিখে Search চাপুন বা ক্যাটাগরি বেছে নিন।</div></div>
+  </section>
+
+  <section>
+    <h2>সাম্প্রতিক আপডেট / Version changes</h2>
+    <ul class="updates" id="updates"><li>লোড হচ্ছে…</li></ul>
+  </section>
+
+  <section>
+    <div class="notice">
+      <strong>দ্রষ্টব্য:</strong> APKPure তাদের পেইজে Cloudflare bot-protection ব্যবহার করে, তাই ডেটাসেন্টার IP (GitHub Actions / Vercel) থেকে সরাসরি ক্রল করা কখনো কখনো ব্লক হয়। এইজন্য ক্রলারে একাধিক transport আছে (<code>direct</code>, <code>jina</code>, <code>proxy</code>, <code>cache</code>) এবং ব্লক হলে আগের ভালো স্ন্যাপশট অক্ষত থাকে। নিজের নেটওয়ার্ক থেকে <code>python3 -m scraper.apkpure</code> চালিয়ে বা <code>APKPURE_PROXY_URL</code> সেট করে নতুন ডেটা পুশ করলে সব endpoint ৫ মিনিটের মধ্যে আপডেট হয়ে যায়।
+    </div>
+  </section>
+
+  <footer>
+    Data source: <a href="https://m.apkpure.com/" target="_blank" rel="noopener">APKPure</a> ·
+    Metadata only, no APK files are hosted here ·
+    <span id="footerMeta"></span>
+  </footer>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtDate = (s) => s ? new Date(s).toLocaleString('bn-BD', {dateStyle:'medium', timeStyle:'short'}) : '—';
+
+async function json(path) {
+  const r = await fetch(path);
+  if (!r.ok) throw new Error(path + ' -> ' + r.status);
+  return r.json();
+}
+
+function appCard(app) {
+  const img = app.icon ? `<img src="${esc(app.icon)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : '<div style="width:56px;height:56px;border-radius:13px;background:#0b1020;flex:none"></div>';
+  const version = app.version ? `v${esc(app.version)}` : '';
+  const size = app.size ? ` · ${esc(app.size)}` : '';
+  const rating = (app.rating !== null && app.rating !== undefined) ? ` · ★ ${esc(app.rating)}` : '';
+  const cat = app.category ? `<div class="tag">${esc(app.category.name || app.category.slug)}</div>` : '';
+  const link = app.download || app.download_page || app.detail_url;
+  return `<div class="app">${img}<div class="body">
+    <h3 title="${esc(app.name)}">${esc(app.name)}</h3>
+    <p title="${esc(app.package)}">${esc(app.package)}</p>
+    <p>${version}${size}${rating}</p>${cat}
+    ${link ? `<a class="dl" href="${esc(link)}" target="_blank" rel="noopener">↓ Download</a>` : ''}
+  </div></div>`;
+}
+
+function renderApps(apps, heading) {
+  $('results').innerHTML = apps.length
+    ? apps.map(appCard).join('')
+    : `<div class="empty">${esc(heading || 'কিছু পাওয়া যায়নি')}</div>`;
+}
+
+async function loadHealth() {
+  try {
+    const h = await json('/api/health');
+    $('statApps').textContent = h.data.app_count.toLocaleString('bn-BD');
+    $('statCats').textContent = h.data.category_count.toLocaleString('bn-BD');
+    $('statUpdates').textContent = h.data.update_count.toLocaleString('bn-BD');
+    $('statTime').textContent = h.data.generated_at ? fmtDate(h.data.generated_at) : '—';
+    $('statusText').textContent = h.status === 'ok'
+      ? `সক্রিয় · ${h.data.origin === 'github' ? 'GitHub snapshot' : 'bundled snapshot'}`
+      : 'কোনো স্ন্যাপশট নেই';
+    if (h.status === 'ok') $('dot').classList.add('ok');
+    $('footerMeta').textContent = `snapshot ${h.data.data_hash ? h.data.data_hash.slice(0, 12) : ''} · ${h.checked_at}`;
+  } catch (e) {
+    $('statusText').textContent = 'API পৌঁছানো যাচ্ছে না';
+  }
+}
+
+async function loadCategories() {
+  try {
+    const r = await json('/api/categories');
+    const list = r.data.filter(c => c.app_count > 0);
+    $('chips').innerHTML = `<button class="chip active" data-slug="">সব অ্যাপ <small>${r.data.reduce((n,c)=>n+c.app_count,0)}</small></button>` +
+      list.map(c => `<button class="chip" data-slug="${esc(c.slug)}">${esc(c.name)} <small>${c.app_count}</small></button>`).join('');
+    $('chips').querySelectorAll('.chip').forEach(btn => btn.addEventListener('click', async () => {
+      $('chips').querySelectorAll('.chip').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const slug = btn.dataset.slug;
+      const path = slug ? `/api/categories/${encodeURIComponent(slug)}?limit=60` : '/api/apps?limit=60&sort=rating&order=desc';
+      $('results').innerHTML = '<div class="empty">লোড হচ্ছে…</div>';
+      try { renderApps((await json(path)).data, 'এই ক্যাটাগরিতে এখনো কোনো অ্যাপ নেই'); }
+      catch (e) { $('results').innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+    }));
+  } catch (e) { $('chips').textContent = 'ক্যাটাগরি লোড করা যায়নি'; }
+}
+
+async function loadUpdates() {
+  try {
+    const r = await json('/api/updates?limit=8');
+    $('updates').innerHTML = r.data.length
+      ? r.data.map(u => `<li><strong>${esc(u.name)}</strong> — <code>${esc(u.old_version || '?')}</code> → <code>${esc(u.new_version || '?')}</code> <span class="desc">(${fmtDate(u.detected_at)})</span></li>`).join('')
+      : '<li>এখনো কোনো ভার্সন পরিবর্তন রেকর্ড করা হয়নি। পরবর্তী ক্রলে পুরনো ও নতুন ভার্সন তুলনা করে এখানে যোগ হবে।</li>';
+  } catch (e) { $('updates').innerHTML = '<li>আপডেট ফিড লোড করা যায়নি</li>'; }
+}
+
+async function doSearch() {
+  const q = $('q').value.trim();
+  if (!q) { renderApps((await json('/api/apps?limit=24&sort=name')).data); return; }
+  $('results').innerHTML = '<div class="empty">খোঁজা হচ্ছে…</div>';
+  try { renderApps((await json('/api/search?q=' + encodeURIComponent(q) + '&limit=40')).data, `“${q}” এর জন্য কিছু পাওয়া যায়নি`); }
+  catch (e) { $('results').innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+}
+
+$('searchBtn').addEventListener('click', doSearch);
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter') doSearch(); });
+loadHealth(); loadCategories(); loadUpdates();
+</script>
+</body>
+</html>
