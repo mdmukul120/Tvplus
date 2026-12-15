@@ -15,7 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from scraper.apkpure import Fetcher, discover_categories, run  # noqa: E402
+from scraper.apkpure import Fetcher, discover_categories, extract_app_links, run  # noqa: E402
 
 BASE = "https://apkpure.com"
 
@@ -96,6 +96,15 @@ TELEGRAM_DOWNLOAD = """
 <html><body><a href="https://d.apkpure.com/b/APK/org.telegram.messenger?version=latest">Download APK (70 MB)</a></body></html>
 """
 
+# Jina reader / other proxies may return markdown instead of HTML.
+MARKDOWN_CATEGORY = """
+Title: Best Communication Apps for Android Free Download
+
+- [![WhatsApp Messenger APK](https://image.winudf.com/v2/image1/abc/icon.webp?w=160)](https://apkpure.com/whatsapp-android/com.whatsapp "WhatsApp Messenger APK")
+[WhatsApp Messenger](https://apkpure.com/whatsapp-android/com.whatsapp) [Download](https://apkpure.com/whatsapp-android/com.whatsapp/download)
+- [Telegram](https://apkpure.com/telegram/org.telegram.messenger "Telegram APK") [Download](https://apkpure.com/telegram/org.telegram.messenger/download)
+"""
+
 
 def write_fixture(fetcher, url, content):
     path = fetcher._cache_path(url)
@@ -142,6 +151,13 @@ def main():
 
         found = {c["slug"] for c in discover_categories(fetcher)}
         assert {"communication", "tools", "game_action"} <= found, f"category discovery failed: {found}"
+
+        # Markdown reader output is converted into HTML the parsers understand.
+        write_fixture(fetcher, f"{BASE}/communication", MARKDOWN_CATEGORY)
+        md_items = extract_app_links(fetcher.soup(f"{BASE}/communication"), "communication")
+        assert "com.whatsapp" in md_items and "org.telegram.messenger" in md_items, "markdown link parsing failed"
+        assert md_items["com.whatsapp"]["icon"].startswith("https://image.winudf.com")
+        write_fixture(fetcher, f"{BASE}/communication", CATEGORY_HTML)
 
         assert run(args_for(out, cache)) == 0, "first crawl failed"
         apps = json.loads((out / "apps.json").read_text())

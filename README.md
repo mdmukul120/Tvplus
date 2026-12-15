@@ -114,7 +114,7 @@ APKPure-এর HTML পেইজে Cloudflare bot-challenge আছে। GitHub
 | Transport | ব্যবহার |
 |---|---|
 | `direct` | বাড়ি/অফিস/রেসিডেনশিয়াল নেটওয়ার্ক থেকে (সাধারণত কাজ করে) |
-| `jina` | `https://r.jina.ai/` reader fallback |
+| `jina` | `https://r.jina.ai/` reader fallback (markdown কে HTML লিংক/ইমেজে রূপান্তর করে) |
 | `proxy` | নিজের proxy: `--proxy-url 'https://your-proxy.example/?url={url}'` অথবা `APKPURE_PROXY_URL` |
 | `cache` | আগে থেকে সেভ করা HTML: `--html-cache ./html_cache` |
 

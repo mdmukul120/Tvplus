@@ -60,6 +60,8 @@ jobs:
           APKPURE_TRANSPORT: ${{ inputs.transports || 'direct,jina' }}
           APKPURE_PROXY_URL: ${{ secrets.APKPURE_PROXY_URL }}
           APKPURE_DELAY: '0.7'
+          APKPURE_TIMEOUT: '15'
+          APKPURE_RETRIES: '0'
         run: python3 -m scraper.apkpure --output-dir public/data
 
       - name: Keep the last good snapshot when the source is blocked

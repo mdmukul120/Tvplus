@@ -222,7 +222,39 @@ class Fetcher:
 
     def soup(self, url):
         body = self.get(url)
-        return BeautifulSoup(body, "html.parser") if body else None
+        if not body:
+            return None
+        # The Jina reader returns markdown rather than HTML. Turn its links
+        # and images into a small HTML document so the same parsers work.
+        if not body.lstrip().lower().startswith(("<", "<!doctype")):
+            body = markdown_to_html(body)
+        return BeautifulSoup(body, "html.parser")
+
+
+def markdown_to_html(text):
+    """Minimal markdown -> HTML conversion for reader-proxy responses.
+
+    Handles the common nested case ``[![alt](icon)](detail "title")`` by
+    replacing images with placeholders first, so link escaping does not
+    mangle the generated ``<img>`` tag.
+    """
+    images = []
+
+    def stash_image(match):
+        images.append(
+            f'<img alt="{html.escape(match.group(1))}" src="{html.escape(match.group(2))}">'
+        )
+        return f"\x00IMG{len(images) - 1}\x00"
+
+    text = re.sub(r"!\[([^\]]*)\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)", stash_image, text)
+    text = re.sub(
+        r"\[([^\]]*)\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)",
+        lambda m: f'<a href="{html.escape(m.group(2))}">{html.escape(m.group(1))}</a>',
+        text,
+    )
+    for index, tag in enumerate(images):
+        text = text.replace(f"\x00IMG{index}\x00", tag)
+    return "<html><head></head><body>" + text.replace("\n", "\n<br>") + "</body></html>"
 
 
 # ---------------------------------------------------------------------------
